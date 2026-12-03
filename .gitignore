@@ -1,0 +1,17 @@
+﻿# LaTeX build artifacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
+*.bak
+pdflatex*.fls
+
+# editor / OS
+.vscode/settings.json
+Thumbs.db
+desktop.ini

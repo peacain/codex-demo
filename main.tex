@@ -1,0 +1,60 @@
+\documentclass[12pt]{article}
+%\usepackage{ctex}
+\usepackage[normalem]{ulem}
+\usepackage{graphicx} % Required for inserting images
+\graphicspath{{./}{figures/}}
+
+% --- 缺图也能编译：图片缺失时画一个占位框，而不是直接报错 ---
+\newcommand{\figorbox}[2][\linewidth]{%
+  \IfFileExists{#2}{\includegraphics[width=#1]{#2}}{%
+    \fbox{\parbox[c][4.5cm][c]{#1}{\centering\ttfamily\small
+      MISSING IMAGE\\[3pt] #2\\[3pt]
+      \normalfont\footnotesize put this file next to main.tex\\
+      (or into a figures/ subfolder)}}}}
+
+\title{Disco Elysium: A Masterpiece of Narrative and Choice
+}
+
+\author{peacain ning\thanks{1.peacain is handsome}}
+
+\date{\today}
+
+
+\begin{document}
+
+\maketitle
+{\itshape
+Released in 2019 by the independent studio ZA/UM, Disco Elysium is not just a video game; it is an extraordinary narrative experience that redefines the role-playing genre. Set in the fictional, politically fractured world of Elysium, players take on the role of a severely amnesiac detective recovering from a bender. Tasked with solving a gruesome murder in the war-torn district of Martinaise, the protagonist must piece together not only the mystery of the case but also the shattered fragments of his own identity.
+}\par
+
+{\bfseries
+"The Furies make their home in every household mirror.
+Even the clearest water in the world---that deep abyss
+can bring about utter catastrophe."\par}
+
+\clearpage
+\twocolumn
+
+\large
+
+What truly sets Disco Elysium apart is its revolutionary approach to gameplay. It completely discards traditional combat systems. Instead, the game relies entirely on dialogue, investigation, and skill checks. The protagonist's psyche is divided into 24 distinct skills---ranging from "Logic" and "Empathy" to "Electrochemistry" and "Inland Empire"---which actively converse with the player. These skills act as inner voices, offering different perspectives, arguing with one another, and drastically shaping how the world is perceived and how the story unfolds.
+
+\begin{figure}[t]
+    \centering
+    \figorbox{ning 00.png}
+\end{figure}
+
+The writing is widely regarded as some of the best in the history of the medium. It is deeply philosophical, politically charged, hilariously absurd, and profoundly melancholic. The game does not offer simple "good" or "evil" choices; instead, it presents complex ideological debates and deeply human dilemmas. Every conversation is a web of consequences, and failure is often just as rewarding as success, leading to unexpected and memorable narrative branches.
+
+\begin{figure}[t]
+    \centering
+    \figorbox{ning 01.png}
+\end{figure}
+
+Visually, the game is striking. It features a unique, painterly art style that looks like a moving oil painting, brought to life by an atmospheric, hauntingly beautiful soundtrack. The fully voiced dialogue, added in the Final Cut edition, further elevates the experience, giving a distinct and unforgettable voice to every character.
+
+Ultimately, Disco Elysium is a profound exploration of human nature, trauma, politics, and the search for meaning in a broken world. It is a challenging, thought-provoking, and deeply rewarding experience that proves video games can be as intellectually and emotionally powerful as any great novel or film. It is an absolute must-play for anyone who cherishes exceptional storytelling.%
+\footnote{[Inland Empire: Legendary - Success]
+The Furies do not live in Tartarus. They live in the glass of every bathroom cabinet, in the silver spoon of every dining table. Even the clearest water---the kind you drink to purify yourself---holds a deep pool capable of swallowing you whole. You cannot wash away what you are.}
+
+\end{document}
